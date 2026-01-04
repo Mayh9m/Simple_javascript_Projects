@@ -1,0 +1,82 @@
+
+@font-face {
+    font-family: "Font";
+    src: url(./assets/fonts/static/Inter-Regular.ttf) format("truetype");
+}
+body{
+    background-color: hsl(0, 0%, 8%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.container{
+    width : 40vh;
+    height : 60vh;
+    background-color: hsl(0, 0%, 12%) ;
+ 
+    border-radius: 1vh;
+    
+}
+.flex
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4vh;
+}
+.profile-image{
+    border-radius: 7vh;
+    width: 5em;
+    /* justify-content: center; */
+    /* margin-top: 5vh; */
+    align-items: center;
+}
+.nameflex{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.name{
+    
+    margin-bottom: 5px;
+    color: white;
+    font-family: "Font", sans-serif;
+}
+
+.address{
+    
+    margin-top: 0;
+    color: hsl(75, 94%, 57%);
+    font-family: "Font", sans-serif;
+}
+.description{
+    color: hsl(0, 0%, 100%);
+    margin-top: 15px;
+    font-family: "Font", sans-serif;
+    font-weight: 200;
+}
+.socialmedia{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+}
+.box
+{
+    width: 35vh;
+    height: 5vh;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    text-align: center;
+    border-radius: 1vh;
+    display: flex;                /* Add this */
+    align-items: center;          /* Add this */
+    justify-content: center;      /* Add this */
+    margin-bottom: 7px;
+    font-family: "Font", sans-serif;
+    font-weight: 600;
+    
+}

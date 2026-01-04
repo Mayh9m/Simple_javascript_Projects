@@ -1,0 +1,123 @@
+body
+{
+    background-color: hsl(0, 0%, 94%);
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+@font-face {
+    font-family: 'Regularfont';
+    src: url('./assets/fonts/Poppins-Regular.ttf');
+}
+@font-face {
+    font-family: 'italicfont';
+    src: url('./assets/fonts/Poppins-Italic.ttf');
+}
+@font-face {
+    font-family: 'bolditalicfont';
+    src: url('./assets/fonts/Poppins-BoldItalic.ttf');
+
+
+}
+@font-face {
+    font-family: 'boldfont';
+    src: url('./assets/fonts/Poppins-Bold.ttf');
+}
+.container{
+    background-color: hsl(0, 100%, 100%) ;
+    width: 70vh;
+    height: 55vh;
+    border-radius: 2vh;
+    border-bottom-right-radius: 20vh;
+    
+    
+}
+.time {
+    display: flex;
+    flex-direction: row;
+    gap: 4vh; /* space between columns */
+    /* justify-content: center; */
+    padding-left: 6.2vh;
+    margin-top: 5vh;
+    font-family: 'regularfont';
+    color: hsl(0, 1%, 44%);
+}
+
+.child-time {
+    display: flex;
+    flex-direction: column;
+    
+    /* Remove width and padding if not needed */
+    font-size: 1.5vh;
+}
+
+.child-input {
+    /* Remove margin-left and width */
+    height: 5vh;
+    width: 12vh; /* or your preferred width */
+    margin-top: 1vh; /* space between label and input */
+    border-radius: 5px;
+    outline: none;
+    box-shadow: none;
+    border : 1px solid hsl(0, 0%, 86%);
+    font-family: 'boldfont';
+
+}
+
+.divider{
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.dividerline
+{
+    width: 70%;
+    border: none;
+    border-top: 1.5px solid hsl(0, 0%, 86%);
+
+}
+.btn{
+    width: 8vh;
+    height: 8vh;
+    border-radius: 5vh;
+    border: none;
+    background-color: hsl(259, 100%, 65%);
+}
+.image
+{
+    width: 3.5vh;
+    height: 4vh;
+    
+}
+.Displayresult{
+    width: 40vh;
+    height: 18vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 5vh 0 0 8vh;
+    
+}
+.texts{
+    font-family: 'bolditalicfont';
+    font-weight: 700;
+    font-size: 7vh;
+    margin: 0;
+    height: 8vh;
+}
+#years-output{
+    color: hsl(259, 100%, 65%);
+    font-size: 7vh;
+}
+#months-output{
+    color: hsl(259, 100%, 65%);
+    font-size: 7vh;
+}
+#days-output{
+    color: hsl(259, 100%, 65%);
+    font-size: 7vh;
+}

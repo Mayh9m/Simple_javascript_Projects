@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Age calculator app</title>
+  <link rel='stylesheet' href="style.css">
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+<div class="container">
+<div class="time">
+  <div class="child-time">
+    <label>Date</label>
+    <input type="number" class="child-input" id="day" placeholder="DD" min="1" max="31">
+  </div>
+  <div class="child-time">
+    <label>Month</label>
+    <input type="number" class="child-input" id="month" placeholder="MM" min="1" max="12">
+  </div>
+  <div class="child-time">
+    <label>Year</label>
+    <input type="number" class="child-input" id="year" placeholder="YYYY" min="1900" max="2025">
+  </div>
+</div>
+   <div class="divider">
+    <div class="dividerline"></div>
+          <button class="btn" id="calculate" type="submit" ><img class="image"src="./assets/images/icon-arrow.svg" alt=""></button>
+
+   </div>
+
+   <div class="Displayresult">
+            <p class="texts">
+                <span id="years-output" class="slots">--</span> years
+            </p>
+            <p class="texts">
+                <span id="months-output" class="slots">--</span> months
+            </p>
+            <p class="texts">
+                <span id="days-output" class="slots">--</span> days
+            </p>
+        </div>
+
+  </div>
+  </body>
+<script src="script.js"></script>
+</body>
+</html>
